@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi there 👋我是韩炫煜
+欢迎来到我的 GitHub 主页！这里记录着我作为电气工程专业学生的学习与成长轨迹。
 
-<!--
-**hxy-1207/HXY-1207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🛠️ 关于我
+- 🔭 目前正在学习：电力系统分析、PLC 编程、Matlab/Simulink 仿真、电机与拖动基础
+- 🌱 近期深耕方向：工业自动化控制、电力电子技术、电路原理与电力系统潮流计算
+- 🎯 未来目标：成为一名懂控制、能仿真、会落地的电气工程师
+- 📚 学习习惯：喜欢把课堂作业、课程设计和仿真练习都整理成可复用的代码与笔记
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 技能与工具栈
+| 类别 | 工具/技术 |
+| :--- | :--- |
+| 编程语言 | Python、C/C++、MATLAB |
+| 仿真工具 | MATLAB/Simulink、PSCAD、Multisim |
+| 工控与PLC | Siemens S7-1200/1500、TIA Portal、梯形图/结构化文本 |
+| 电力系统 | 潮流计算、短路分析、继电保护原理 |
+| 版本控制 | Git、GitHub |
+
+---
+
+### 📫 如何找到我
+- GitHub：[@HXY-1207](https://github.com/HXY-1207)
+- 学习交流：可以直接在仓库 Issues 给我留言，一起讨论电气相关的问题~
+
+---
+
+### ✨ 一个关于我的小 Fact
+我超喜欢在仿真里调参数，每次看到波形完美跑通的那一刻，比什么都有成就感！😎
